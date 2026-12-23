@@ -39,6 +39,31 @@ topics:
     cpc_prefixes: ["G06N3/", "G06N20/", "G06N5/"]
     keywords: ["large language model", "neural network", "machine learning", "transformer"]
 
+  - name: Privacy, surveillance and manipulation
+    # Any technology, not only software. Covers both sides: patents that sense or
+    # influence people, and patents that protect them from it.
+    description: >
+      Sensing, inferring or influencing what people think, feel or do, often without
+      their awareness: brainwave and biometric monitoring, emotion and mental state
+      detection, covert or background tracking of user activity, location and
+      behavior, behavioral profiling, persuasion, subliminal or targeted stimuli,
+      and influence on mood, attention or sleep; also protections against these,
+      such as consent, anonymization and privacy preservation of personal data.
+    cpc_prefixes:
+      - "A61B5/16"      # psychological state, emotion, attention
+      - "A61M21/"       # inducing changes in state of consciousness
+      - "G10L25/63"     # emotion from voice
+      - "G06V40/174"    # facial expression recognition
+      - "G06F21/6245"   # protecting personal data
+      - "H04W12/02"     # privacy in wireless networks
+      - "G06Q30/0269"   # ads targeted by user profile
+      - "H04N21/442"    # monitoring viewers and devices
+    keywords: ["brainwave", "brain wave", "neural data", "mental state", "cognitive state",
+               "emotional state", "emotion recognition", "subliminal", "persuasive",
+               "surveillance", "eavesdrop", "covert", "user tracking", "location tracking",
+               "behavioral profile", "user behavior", "without the user's knowledge",
+               "privacy", "personal data", "user consent", "dark pattern"]
+
 scoring:
   top_n: 15          # max matches per topic in each digest
   min_score: 0.10    # raise to cut noise, lower to see more
