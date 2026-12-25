@@ -1,325 +1,432 @@
-# Patent digest - 2026-12-18
+# Patent digest - 2026-12-25
 
-Files: ipg261215.zip, ipa261217.zip  
-Scanned 16,287 documents, 1,010 passed the CPC/keyword filter.
+Files: ipg261222.zip, ipa261224.zip  
+Scanned 17,300 documents, 1,271 passed the CPC/keyword filter.
 
 ## Neuromodulation and brain stimulation (15)
 
-### [Adaptive Deep Brain Stimulation for Sleep Stage Targeting to Treat Sleep Dysfunction](https://patents.google.com/patent/US20260402483A1/en)
-`US20260402483A1` | Application | Simon J. LITTLE, Clay SMYTH | published 2026-12-17 | filed 2024-06-07 | score 0.31
+### [Method and apparatus for measuring brain synchronization](https://patents.google.com/patent/US12835849B2/en)
+`US12835849B2` | Grant | Li-Da Huang | published 2026-12-22 | filed 2024-06-03 | score 0.34
 
-Devices, systems, software, and methods are provided for treating sleep dysfunction in a subject using nighttime deep brain stimulation. Deep brain stimulation is performed with a neural recording device that records brain electrical signal data while the subject is sleeping. Machine learning computational models are used to detect and classify patterns of neural activity associated with different sleep features or...
+A system for in vivo and transcranial stimulation of brain tissue of a subject may include at least one light source; a controller to control operation of the light source; a signal detecting unit and a processor configured to receive a signal from the signal detecting unit; analyze the signal and generate a feedback signal to the controller to control the light source until optimal results are obtained, wherein the...
 
-CPC: A61N 1/36078, A61B 5/1126, A61B 5/293, A61B 5/37, A61B 5/374
+CPC: A61N 5/0613, A61B 5/377, A61N 2005/0626, A61N 2005/0659, A61N 5/067
 
-### [DEVICES, SYSTEMS, METHODS FOR NEUROMODULATION](https://patents.google.com/patent/US20260402510A1/en)
-`US20260402510A1` | Application | Washington University | published 2026-12-17 | filed 2026-06-11 | score 0.27
+### [COMBINATION THERAPY FOR THE TREATMENT OF DEPRESSION](https://patents.google.com/patent/US20260410413A1/en)
+`US20260410413A1` | Application | Flow Neuroscience, Inc. | published 2026-12-24 | filed 2026-09-03 | score 0.32
 
-A wearable device for neuromodulation using ultrasound including a transducer operable to generate ultrasound, an an Airy-beam metasurface coupled to the transducer and configured to shape the ultrasound to form at least one focal region at a selected target region of a subject when the wearable device is secured relative to the subject.
+Provided are methods for treating depression and depression-related conditions by combining administration of pharmacologic agents and neuromodulation induced by transcranial electrical stimulation.
 
-CPC: A61N 7/02, A61N 2007/0026, A61N 2007/0056, A61N 2007/0073, A61N 2007/0078
+CPC: A61N 1/36025, A61K 31/135, A61K 31/136, A61K 31/137, A61K 31/138
 
-### [PHOTOBIOMODULATION AND NEUROMODULATION USING CONTROLLED POLARIZATION CHARACTERISTICS OF ELECTROMAGNETIC RADIATION](https://patents.google.com/patent/US20260402502A1/en)
-`US20260402502A1` | Application | Leptude, Inc. | published 2026-12-17 | filed 2026-06-11 | score 0.25
+### [Neuromonitoring systems](https://patents.google.com/patent/US12839357B2/en)
+`US12839357B2` | Grant | Synchron Australia Pty Limited | published 2026-12-22 | filed 2024-05-07 | score 0.32
 
-A system for photobiomodulation and neuromodulation using controlled polarization characteristics of electromagnetic radiation is disclosed. A source of electromagnetic radiation generates image light, and a controllable polarization element modifies one or more polarization characteristics of the image light according to a stimulation protocol. In some embodiments, the source comprises a display apparatus...
+Brain-computer interface (“BCI”) systems that provide paralyzed individuals with more meaningful autonomy and independence. Including BCI systems used by an individual that requires less assistance from, or even in the absence of, a care giver, BCI systems that provide an objective and functional measurement of the effectiveness of a motor neuroprostheses in restoring motor outputs.
 
-CPC: A61N 5/0622, A61N 2005/0627, A61N 2005/0642, A61N 2005/0663
+CPC: G06N 3/061, G06F 3/015
 
-### [SYSTEMS AND METHODS FOR TREATING INFLAMMATORY BOWEL DISEASE USING NEUROMODULATION](https://patents.google.com/patent/US20260402481A1/en)
-`US20260402481A1` | Application | BOOMERANG MEDICAL, INC., MEDTRONIC, INC. | published 2026-12-17 | filed 2023-08-18 | score 0.25
+### [PARALLEL DUAL ELECTRODE STIMULATION OF AFFERENTS FOR DEEP BRAIN MODULATION](https://patents.google.com/patent/US20260410400A1/en)
+`US20260410400A1` | Application | University of Virginia Patent Foundation | published 2026-12-24 | filed 2026-06-18 | score 0.31
 
-Systems and methods for treating Inflammatory Bowel Disease (IBD) using neuromodulation are described herein. For example, IBD can be treated by delivering an electrical signal to one or more sacral nerves of a patient via an implanted signal delivery device positioned proximate one or more of the patient's sacral nerves. In some embodiments, the electrical signal can modulate neural activity in the patient, which...
+Disclosed herein is a method of neuromodulation that includes identifying a target brain structure of a subject, identifying a plurality of afferent nerve fibers projecting to the target brain structure, positioning a first stimulation electrode and a second stimulation electrode adjacent to the plurality of afferent nerve fibers and outside the target brain structure, wherein the plurality of afferent nerve fibers...
 
-CPC: A61N 1/36062, A61N 1/36164, A61N 1/36171, A61N 1/36175, A61N 1/0556
+CPC: A61N 1/0534, A61N 1/36064, A61N 1/36135, A61N 1/36175
 
-### [SYSTEM FOR MICTURITION CONTROL IN A MAMMAL WITH BLADDER DISFUNCTION](https://patents.google.com/patent/US20260402477A1/en)
-`US20260402477A1` | Application | ECOLE POLYTECHNIQUE FÉDÉRALE DE LAUSANNE, UTI LIMITED PARTNERSHIP | published 2026-12-17 | filed 2023-11-07 | score 0.25
+### [PATTERNED BURSTS FOR IMPROVED DEEP BRAIN STIMULATION](https://patents.google.com/patent/US20260410420A1/en)
+`US20260410420A1` | Application | Boston Scientific Neuromodulation Corporation | published 2026-12-24 | filed 2026-05-06 | score 0.30
 
-The present invention relates to a neuromodulation/neurostimulation system (10) for stimulating at least one neuronal circuitry responsible for micturition control in a mammal with bladder disfunction, especially for bladder relaxation and/or for bladder voiding, said system (10) comprising: —at least one control unit (12), and —at least one stimulation unit (14), configured and arranged to provide electrical...
+A neurostimulation system may include a neurostimulator and a processing system. The processing system may be configured to deliver therapy using the neurostimulator to a patient with pathological neural activity. The neural activity signal may include both healthy and pathological neural activity, with a distinction between the two based on a distribution of burst durations. The system may deliver a patterned...
 
-CPC: A61N 1/36007, A61N 1/36062, A61N 1/36139
+CPC: A61N 1/36178, A61N 1/0534, A61N 1/36067, A61N 1/36139, A61N 1/36171
 
-### [Electronic circuit for delivering bi-directional electrical stimulation](https://patents.google.com/patent/US12828189B2/en)
-`US12828189B2` | Grant | BRAINPATCH LTD | published 2026-12-15 | filed 2022-12-28 | score 0.25
+### [DISTRIBUTED BRAIN-COMPUTER INTERFACE WITH MULTI-MODAL SPARSE SENSORS AND EDGE-BASED VIRTUAL ELECTRODE GENERATION](https://patents.google.com/patent/US20260409585A1/en)
+`US20260409585A1` | Application | Oaya, Inc. | published 2026-12-24 | filed 2026-06-19 | score 0.29
 
-A circuit arrangement for delivering electric stimuli to a user, wherein the circuit arrangement comprises an electric circuit including a pair of current sources including a first current source and a second current source, and an inverting voltage mirror. The inverting voltage mirror provides an inverted signal for controlling operation of at least one of the current sources. The circuit arrangement creates a...
+Disclosed are systems and methods for whole-brain neural signal monitoring from a sparse array of sensors using AI-based signal reconstruction. The system tokenizes multichannel neural signals by segmenting time-series data into temporal chunks, projecting chunks onto learned basis filters, and applying spatial and positional encoding to generate token sequences. A trained transformer-based neural network processes...
 
-CPC: A61N 1/025, A61N 1/0408, A61N 1/20, A61N 1/36025, A61N 1/36034
+CPC: A61B 5/372, A61B 5/4836, A61B 5/7221, A61B 5/7267, G16H 20/30
 
-### [Systems and methods for ultrasound neuromodulation of desired anatomical targets](https://patents.google.com/patent/US12828234B2/en)
-`US12828234B2` | Grant | Surf Therapeutics, Inc. | published 2026-12-15 | filed 2026-01-14 | score 0.24
+### [Systems and Methods for Targeted Obsessive-Compulsive Disorder Transcranial Magnetic Stimulation Treatment](https://patents.google.com/patent/US20260410432A1/en)
+`US20260410432A1` | Application | The Board of Trustees of the Leland Stanford Junior University | published 2026-12-24 | filed 2026-06-24 | score 0.27
 
-Ultrasound energy therapy devices, systems, and methods for the treatment of a condition via neuromodulation of a nerve in a tissue, such as a spleen or liver. A therapy device having a transducer array configured to transmit ultrasound energy to the spleen or liver for neuromodulation. One or more transducers configured to transmit and receive ultrasound energy to detect the presence of bone or air between the...
+A system for personalized transcranial magnetic stimulation (TMS) treatment of obsessive-compulsive disorder (OCD) includes a targeting server and a TMS system in communication with the targeting server. The targeting server includes a processor and a memory storing a TMS targeting application that, when executed by the processor, causes the processor to receive structural MRI (sMRI) data and resting-state...
 
-CPC: A61N 7/00, B06B 1/0622, B06B 1/0651, A61N 2007/0026, A61N 2007/006
+CPC: A61N 2/006, A61N 2/02
 
-### [3D BRAIN-CLICK USING BINOCULAR DISPLAY](https://patents.google.com/patent/US20260405418A1/en)
-`US20260405418A1` | Application | Snap Inc. | published 2026-12-17 | filed 2026-08-04 | score 0.24
+### [Systems and Methods for Determining Therapeutic Neurostimulation Thresholds](https://patents.google.com/patent/US20260410436A1/en)
+`US20260410436A1` | Application | Magnus Medical, Inc. | published 2026-12-24 | filed 2026-09-04 | score 0.27
 
-A method and system for detecting intentional selection of a user interface element using a binocular display. A first visual stimulus is presented stereoscopically to a user’s eyes at a first virtual depth perceived by the user's depth perception and overlapping a first position within a field of view of the user. A second visual stimulus is presented stereoscopically to the user’s eyes at a second virtual depth...
+Described herein are methods and systems to facilitate treatment of neurological and psychiatric disorders using transcranial magnetic stimulation. The methods and systems may provide for the decrease in the time needed to determine the motor threshold. The methods and systems generally reduce the complexity of obtaining a motor threshold while providing a more reliable and less intensive motor threshold...
 
-CPC: G06F 3/015, H04N 13/128, H04N 13/344, H04N 13/383
+CPC: A61N 2/02, A61N 2/006, A61N 2/008, G16H 20/40
 
-### [Automatic detection-therapy systems for cardiac arrhythmias and cardiovascular monitoring system](https://patents.google.com/patent/US12827651B2/en)
-`US12827651B2` | Grant | David C. Shaw | published 2026-12-15 | filed 2026-04-28 | score 0.24
+### [INTRACRANIAL NEURONAL ELECTRICAL STIMULATION SYSTEM BASED ON INTERICTAL EPILEPTIC ACTIVITY FOR THE TREATMENT OF EPILEPTIC SEIZURES](https://patents.google.com/patent/US20260410417A1/en)
+`US20260410417A1` | Application | Vasileios KOKKINOS, Athanasios KAKAROUNTAS | published 2026-12-24 | filed 2023-09-07 | score 0.27
 
-An auricular electrocardiogram (ECG) monitoring system, a Speckle Contrast Optical Spectroscope (SCOS), a speckle-plethysmography (SPG) and an auricular EEG are integrated to detect and guide therapy of serious cardiac arrhythmia and impending serious cardiac arrhythmia. An automatic detection-therapy system comprises the auricular ECG, SCOS, SPG (PPG), EEG and neuromodulation units. When ECG signals and cerebral...
+An intracranial neuronal electrical stimulation system for the treatment of epilepsy and other brain disorders involving seizures is provided, that applies intracranial neuronal electrical stimulation to interictal epileptic activity in an individualized manner, immediately upon detection of each interictal epileptic pattern, and in which stimulation is activated via intracranial electroencephalographic (EEG)...
 
-CPC: A61B 5/4836, A61B 5/0006, A61B 5/0205, A61B 5/02108, A61B 5/02141
+CPC: A61N 1/36064, A61N 1/36139, A61N 1/37247, A61N 1/3787
 
-### [Movement disorder therapy system, devices and methods of remotely tuning](https://patents.google.com/patent/US20260402484A1/en)
-`US20260402484A1` | Application | Great Lakes NeuroTechnologies Inc. | published 2026-12-17 | filed 2026-08-11 | score 0.23
+### [Systems and methods of pudendal nerve stimulation for preventing incontinence](https://patents.google.com/patent/US12835830B1/en)
+`US12835830B1` | Grant | EBT MEDICAL, INC. | published 2026-12-22 | filed 2025-10-14 | score 0.25
 
-A movement disorder therapy tuning system includes a movement disorder therapy device (such as a deep brain stimulation device or drug delivery pump) operable according to adjustable therapy parameters, a diagnostic device worn or carried by a subject, a processor, a display, and a wireless interface. The diagnostic device includes one or more motion or physiological sensors to measure subject movement. The...
+A neuromodulation system includes a conductive element, a magnetic field generator, a power module and a computer processor. The conductive element located internal a patient's body. At least a portion of the conductive element is positioned adjacent to a target tissue. The magnetic field generator is positioned external to the patient's body. The magnetic field generator generates a time varying magnetic field for...
 
-CPC: A61N 1/36139, A61N 1/36067, G16H 20/10, G16H 40/60
+CPC: A61N 1/36007, A61N 1/0456, A61N 1/0472, A61N 1/0556, A61N 1/36014
 
-### [APPARATUS FOR NON-INVASIVE NEUROSTIMULATION AND SURGICAL DEVICE](https://patents.google.com/patent/US20260406856A1/en)
-`US20260406856A1` | Application | FORBENCAP GmbH | published 2026-12-17 | filed 2024-02-21 | score 0.23
+### [Method and apparatus for closed-loop steering for neuromodulation](https://patents.google.com/patent/US12835839B2/en)
+`US12835839B2` | Grant | Boston Scientific Neuromodulation Corporation | published 2026-12-22 | filed 2024-08-21 | score 0.23
 
-An apparatus for non-invasive neurostimulation having a stimulation device, or surgical device having at least one surgical instrument. The device for non-invasive neurostimulation or the surgical device has at least one display device, which is designed to display at least one piece of image information, in particular anatomical information and/or generic anatomical and/or functional and/or physiological body...
+An example of a neurostimulation system may include a stimulation output circuit to deliver the neurostimulation, a sensing circuit to sense a signal indicative of a response to the neurostimulation, and a stimulation control circuit to control the delivery of the neurostimulation using stimulation parameters. The stimulation control circuit may include a response detector and a steering module. The response...
 
-CPC: G16H 20/30, A61N 2/006, A61N 2/02, A61N 7/00, A61N 2007/0026
+CPC: A61N 1/36185, A61N 1/05, A61N 1/36071, A61N 1/36132, A61N 1/37247
 
-### [Automatic detection-therapy systems for neuropsychiatric disorders](https://patents.google.com/patent/US12828207B2/en)
-`US12828207B2` | Grant | David C. Shaw | published 2026-12-15 | filed 2026-04-02 | score 0.22
+### [WAVEFORM GENERATOR FOR NEUROMODULATION DEVICE AND METHOD FOR USE](https://patents.google.com/patent/US20260410412A1/en)
+`US20260410412A1` | Application | Hinge Health, Inc. | published 2026-12-24 | filed 2026-06-26 | score 0.22
 
-An extended auricular electroencephalogram (EEG) monitoring system has a processing unit configured to analyze EEG data to detect neuropsychiatric disorders and impending neuropsychiatric disorders. An automatic detection-therapy system includes the auricular EEG monitoring system and one or more neuromodulation units. When presence of EEG signals suggestive of a neuropsychiatric disorder or an impending...
+A device may include a first electrode and a second electrode configured to be worn on the skin of a living body. The device may include a non-transitory memory storing a plurality of waveforms. The device may include a digital-to-analog convertor (DAC) comprising two or more channels and an analog switch configured to switch between the two or more channels. The device may include a controller configured to...
 
-CPC: A61N 1/36139, A61B 5/291, A61B 5/4836, A61B 5/6817, A61N 1/36053
+CPC: A61N 1/36021, A61N 1/0492, A61N 1/36034
 
-### [DEVICE AND METHOD FOR INDUCING HIGH-FREQUENCY OSCILLATIONS IN A BRAIN](https://patents.google.com/patent/US20260402500A1/en)
-`US20260402500A1` | Application | Nuuron GmbH | published 2026-12-17 | filed 2024-03-13 | score 0.21
+### [Mechanical Pulsed Ultrasound Therapy for Modulating Neural Tissue Microenvironments](https://patents.google.com/patent/US20260410451A1/en)
+`US20260410451A1` | Application | Wisconsin Alumni Research Foundation | published 2026-12-24 | filed 2026-08-05 | score 0.22
 
-A device for inducing ripples in a brain of a subject comprises a light source. The light source is adapted for generating light. The generated light has at least two light variations. The at least two light variations are selected from at least two of a spatial variation, a temporal variation, a wavelength spectrum variation, an intensity variation, or a polarization variation. The at least two light variations are...
+Short ultrasound pulses or bursts, delivered at intermediate intensity to the target brain tissue transmits acoustic radiation forces into the targeted brain tissue without generating acoustic cavitation and without cellular fractionization. Thus, the present invention exploits the mechanical effects of high-intensity pressure fields only, without cavitation, by optimizing the interaction between acoustic pulses and...
 
-CPC: A61N 5/0618, A61M 21/02, A61M 2021/005, A61N 2005/0626, A61N 2005/0648
+CPC: A61N 7/022, A61B 90/37, A61B 2090/378, A61N 2007/0039
 
-### [Endoscopic sympathectomy systems and methods](https://patents.google.com/patent/US12828213B2/en)
-`US12828213B2` | Grant | Autonomix Medical, Inc. | published 2026-12-15 | filed 2024-07-12 | score 0.21
+### [Brain activity monitoring based messaging and command system](https://patents.google.com/patent/US12838686B2/en)
+`US12838686B2` | Grant | Timothy Lance Borkowski, James Joseph Woods | published 2026-12-22 | filed 2025-03-17 | score 0.22
 
-A system for controlled sympathectomy procedures is disclosed. A system for controlled micro ablation procedures is disclosed. Methods for performing a controlled surgical procedure are disclosed. A system for performing controlled surgical procedures in a minimally invasive manner is disclosed. An implantable device for monitoring and/or performing a neuromodulation procedure is disclosed.
+Systems and methods are provided, which may be associated with brain computer interface (BCI), and which may use brain activity monitoring data in determining output for presenting a message or implementing a command on a device or system. Two or more signals may be obtained from a user, each generated by the user at least in part by the user engaging in specific thinking to cause value(s) of parameter(s) relating...
 
-CPC: A61N 1/37205, A61B 5/02007, A61B 5/0205, A61B 5/1107, A61B 5/24
+CPC: G06F 3/015
 
-### [Low energy multimodal stimulation](https://patents.google.com/patent/US12828208B2/en)
-`US12828208B2` | Grant | Medtronic, Inc. | published 2026-12-15 | filed 2021-10-08 | score 0.21
+### [Directional stimulation programming](https://patents.google.com/patent/US12835840B2/en)
+`US12835840B2` | Grant | Medtronic, Inc. | published 2026-12-22 | filed 2024-05-06 | score 0.21
 
-This disclosure is directed to devices, systems, and techniques for delivering various stimulation patterns. In some examples, a method includes generating, by stimulation generation circuitry, a first train of electrical stimulation pulses at a first frequency to a first target tissue, and generating, by the stimulation generation circuitry, a second train of electrical stimulation pulses at a second frequency to a...
+Devices, systems, and techniques are disclosed for managing electrical stimulation therapy and/or sensing of physiological signals such as brain signals. For example, a system is configured to receive, for each electrode combination of a plurality of electrode combinations, information representing a signal sensed in response to first electrical stimulation delivered to a patient via a lead, wherein the plurality of...
 
-CPC: A61N 1/36178, A61N 1/36171, A61N 1/36071
+CPC: A61N 1/36192, A61N 1/0534, A61N 1/36135, A61N 1/36164, A61N 1/36171
 
 ## Idle compute and GPU scheduling (15)
 
-### [Application programming interface to identify sharable memory](https://patents.google.com/patent/US12831601B2/en)
-`US12831601B2` | Grant | NVIDIA Corporation | published 2026-12-15 | filed 2022-04-13 | score 0.23
+### [FEDERATED SERVERLESS GPU COMPUTE PLATFORM](https://patents.google.com/patent/US20260414120A1/en)
+`US20260414120A1` | Application | Palo Alto Networks, Inc. | published 2026-12-24 | filed 2025-06-20 | score 0.25
 
-Apparatuses, systems, and techniques to execute one or more application programming interface (API) functions to facilitate parallel computing. In at least one embodiment, one or more APIs are to indicate whether one or more storage locations can be shared during performance of software using various novel techniques described herein.
+A security scan on a Graphics Processing Unit (GPU) workload submission is performed. In response to determining that the GPU workload submission passes the security scan, a snapshot of current GPU resources associated with a plurality of on-premises GPU nodes and a plurality of cloud GPU nodes is determined. Resources for the GPU workload submission are scheduled based on the determined snapshot.
 
-CPC: G06F 9/544, G06F 9/5016, G06F 9/5022, G06F 9/5044, G06F 9/541
+CPC: G06F 9/4881, G06F 9/4893, G06F 9/5044
 
-### [QUOTA-BASED WORKLOAD MANAGEMENT SYSTEM AND METHOD](https://patents.google.com/patent/US20260405640A1/en)
-`US20260405640A1` | Application | Microsoft Technology Licensing, LLC | published 2026-12-17 | filed 2025-06-12 | score 0.20
+### [BUILD SYSTEMS INCORPORATING MACHINE LEARNING (ML) TRAINED SCHEDULERS](https://patents.google.com/patent/US20260414121A1/en)
+`US20260414121A1` | Application | MICROSOFT TECHNOLOGY LICENSING, LLC | published 2026-12-24 | filed 2025-06-24 | score 0.22
 
-Systems and methods are provided for implementing quota-based workload management ("WLM"). A quota-based WLM system includes a plurality of mailboxes for a corresponding plurality of distributed databases. Each mailbox stores resource usage data for each workload that uses resources in a quota-based WLM server among a plurality of distributed quota-based WLM servers of the quota-based WLM system. After receiving a...
+Systems are provided for facilitating scheduling the processing of build tasks and, even more particularly, for systems and methods that incorporate machine learning (ML) schedulers for facilitating the scheduling of build tasks to be processed by compute resources. Preferably, the scheduling of the build tasks is performed by ML schedulers that are trained with training data based on build task compute costs to...
 
-CPC: G06F 9/505, G06F 9/5038, G06F 2209/5022, G06F 2209/504
+CPC: G06F 9/4881, G06F 8/41, G06F 9/5016, G06F 11/3688, G06F 2209/5011
 
-### [Electronic Devices with Delay-Based Distributed Computing](https://patents.google.com/patent/US20260408480A1/en)
-`US20260408480A1` | Application | Apple Inc. | published 2026-12-17 | filed 2026-08-06 | score 0.20
+### [DETERMINISTICALLY FORWARDING RESULTS OF ENDPOINT PROCESSING UNIT COMPUTATIONS THROUGH A NETWORK](https://patents.google.com/patent/US20260416700A1/en)
+`US20260416700A1` | Application | Delos Data Inc. | published 2026-12-24 | filed 2026-08-27 | score 0.20
 
-A primary device may run a software application requiring a compute task. The primary device may receive statistics from a set of secondary devices over wireless communication links. The primary device may process the statistics to determine whether the compute task will be offloaded to the secondary devices or performed locally. The primary device may generate a distribution scheme for the secondary devices based...
+Some embodiments provide a method of executing a distributed application with multiple EPUs that perform computations for the application. The EPUs are connected through a network having network elements. The method iteratively provides instructions to the EPUs to perform computations associated with the application. The method configures each EPU to store results of the computations performed by the EPU in a memory...
 
-CPC: H04W 72/23, G06F 9/4881, G06F 9/5027, H04W 12/06, H04W 24/08
+CPC: H04L 45/24, G06F 9/4881, G06F 9/5027, G06F 9/5083, G06F 9/547
 
-### [RESERVING HARDWARE CAPACITY IN A COMPUTING SYSTEM](https://patents.google.com/patent/US20260405610A1/en)
-`US20260405610A1` | Application | VMware LLC | published 2026-12-17 | filed 2025-06-12 | score 0.19
+### [APPLICATION PROGRAMMING INTERFACE TO INDICATE A NUMBER OF REGISTERS TO BE USED BY INSTRUCTIONS](https://patents.google.com/patent/US20260414074A1/en)
+`US20260414074A1` | Application | NVIDIA Corporation | published 2026-12-24 | filed 2026-09-03 | score 0.20
 
-An example apparatus for executing a virtual machine (VM) in a computing system includes: a hardware platform including a central processing unit (CPU) and a memory; and software, executing on the hardware platform, configured to: deploy the VM into a computer cluster including resources in a resource pool, the resource pool including a first capacity of CPUs, a second capacity of first memory, and a third capacity...
+Apparatuses, systems, and techniques including application programming interfaces (APIs), compilers, and instructions to allocate a number of registers per thread, to deallocate a number of allocated registers for a thread, and to allocate a number of registers per function. For example, a processor performs an API to indicate a number of registers to allocate to a thread when performing matrix multiplication...
 
-CPC: G06F 9/45558, G06F 9/5016, G06F 9/5044, G06F 2009/4557, G06F 2209/503
+CPC: G06F 9/3851, G06F 9/5016, G06F 9/30098
 
-### [ADAPTIVE THREAT HUNTING AGENT FOR OPTIMIZED EXPLORATION BASED ON COMPUTATIONAL AND TEMPORAL CONSTRAINTS](https://patents.google.com/patent/US20260405919A1/en)
-`US20260405919A1` | Application | Microsoft Technology Licensing, LLC | published 2026-12-17 | filed 2025-05-30 | score 0.19
+### [METHOD FOR DETERMINING RESOURCE DISTRIBUTION CONSTRAINTS IN SPARSE DATA ENVIRONMENTS](https://patents.google.com/patent/US20260414126A1/en)
+`US20260414126A1` | Application | Google LLC | published 2026-12-24 | filed 2026-09-08 | score 0.20
 
-The present disclosure relates to systems and methods for cybersecurity threat hunting. The systems and methods use an adaptive threat hunting agent that integrates intelligent decision making capabilities during a cybersecurity threat hunt allowing the adaptive threat hunting agent to deviate from threat hunting playbooks. The adaptive threat hunting agent explores alternative paths for cybersecurity threat hunting...
+Methods, systems, and apparatus, including computer programs encoded on a computer storage medium, for distributing resources to client devices are described. A computer-implemented system receives a request for a resource distribution constraint for a given resource of a first type, determines that a second type of resource that has a sufficient amount of historical distribution data to generate a distribution...
 
-CPC: G06F 21/554, G06F 9/5038, G06F 21/604, G06F 2209/506
+CPC: G06F 9/50
 
-### [Performance monitoring in a distributed storage system](https://patents.google.com/patent/US12833668B2/en)
-`US12833668B2` | Grant | Google LLC | published 2026-12-15 | filed 2023-02-07 | score 0.19
+### [RESOURCE OPTIMIZED PROCESSING OF TASKS USING MULTI-AGENT LANGUAGE MODEL SYSTEMS AND APPLICATIONS](https://patents.google.com/patent/US20260414133A1/en)
+`US20260414133A1` | Application | NVIDIA Corporation | published 2026-12-24 | filed 2025-06-20 | score 0.19
 
-Methods and systems for monitoring performance in a distributed storage system described. One example method includes identifying requests sent by clients to the distributed storage system, each request including request parameter values for request parameters; generating probe requests based on the identified requests, the probe requests including probe request parameter values for probe request parameter values,...
-
-CPC: H04L 43/12, G06F 9/5011, G06F 11/3034, G06F 11/3093, G06F 11/3096
-
-### [METHOD AND SYSTEM FOR ADAPTIVE ORCHESTRATION OF STREAM-BASED DATA PROCESSING WORKLOADS](https://patents.google.com/patent/US20260405636A1/en)
-`US20260405636A1` | Application | Honeywell International Inc. | published 2026-12-17 | filed 2025-06-13 | score 0.19
-
-The disclosure relates to a method for managing data processing workloads in a distributed computing environment. The method includes receiving, at an orchestration management system, a data offset associated with a message stream, where the data offset represents a position in the stream to be processed by a data processing workload. The method further includes comparing the data offset to a previously stored...
+In various examples, resource optimized processing of tasks using multi-agent language model systems and applications is described herein. Systems and methods are disclosed that use a first language model (LM) agent, which is also referred to as the “manager LM agent,” to assign subtasks corresponding to a processing task to second LM agents, which are also referred to as the “worker LM agents,” based on monitored...
 
 CPC: G06F 9/5027
 
-### [INFORMATION PROCESSING APPARATUS, PROGRAM, AND INFORMATION PROCESSING METHOD](https://patents.google.com/patent/US20260405394A1/en)
-`US20260405394A1` | Application | SONY GROUP CORPORATION | published 2026-12-17 | filed 2024-05-20 | score 0.19
+### [Context-aware capacity resolver for distributed computing environment](https://patents.google.com/patent/US12838904B1/en)
+`US12838904B1` | Grant | Netskope, Inc. | published 2026-12-22 | filed 2026-01-28 | score 0.19
 
-An information processing apparatus including a secondary battery and a cold storage device executes processing of determining whether or not a processing capacity of the information processing apparatus is limited by heat generation, determining whether or not to cool a latent heat storage material of the cold storage device, according to a state of charge of the secondary battery, and when it is determined that...
+A capacity resolver system to scale applications in a cloud environment includes multiple Points of presence (PoPs) connected to a cloud orchestration server. The cloud orchestration server predicts, via a machine learning (ML) engine, a capacity floor and a capacity ceiling of an application, and aggregates utilization data to determine a trigger for scaling the application based on multiple parameters. Based on...
 
-CPC: G06F 1/206, G06F 9/5044, G06F 11/3058, G06F 2209/508
+CPC: G06F 9/5027
 
-### [SYSTEMS AND METHODS FOR RETIRING IN MULTI-STREAM DATA MOVEMENT](https://patents.google.com/patent/US20260405630A1/en)
-`US20260405630A1` | Application | Microsoft Technology Licensing, LLC | published 2026-12-17 | filed 2026-08-06 | score 0.19
+### [Systems and methods for it management of distributed computing resources on a peer-to-peer network](https://patents.google.com/patent/US12839565B1/en)
+`US12839565B1` | Grant | EDJX, INC. | published 2026-12-22 | filed 2024-08-02 | score 0.18
 
-A hardware retire circuit includes: one or more input queues, each queue corresponding to an input stream of tasks and being configured to store input task identifiers corresponding to tasks of the input stream; and processing logic configured to: receive a completed task event; determine whether a completed task queue identifier and a completed task identifier of the completed task event match an input task...
+Systems and methods for managing distributed computing resources including blockchain-based management of serverless computing and edge computing. Distributed computing resources are managed on a peer-to-peer network, and serverless functions are hosted on a distributed IT infrastructure. Developers for the serverless functions and providers of distributed IT infrastructure utilize a blockchain-based IT marketplace...
 
-CPC: G06F 9/4881
+CPC: G06Q 40/04, G06F 9/5044, G06F 9/5066, G06F 9/5072, G06N 3/063
 
-### [SMART DEVICE MANAGEMENT RESOURCE PICKER](https://patents.google.com/patent/US20260405895A1/en)
-`US20260405895A1` | Application | Google LLC | published 2026-12-17 | filed 2026-08-26 | score 0.18
+### [Optimizing Utilization Of Cloud-Based Computational Hardware For Machine Learning Applications](https://patents.google.com/patent/US20260414130A1/en)
+`US20260414130A1` | Application | Oracle International Corporation | published 2026-12-24 | filed 2025-06-13 | score 0.18
 
-A method for a smart device management resource picker includes receiving an authorization request from a third party. The authorization request requests access to a user resource managed by the device manager. The device manager manages access controls associated with a plurality of user devises, the access controls are configured by a user. The method also includes determining whether the third party is authorized...
+A system for efficiently scheduling and managing machine learning (MIL) workloads on cloud-based hardware is provided. The system receives a job specification that specifies application code and metadata describing input data for a job. The system applies a generative model to the application code to generate a set of features and applies a prediction model to the set of features and the metadata describing the...
 
-CPC: G06F 21/31, G06F 9/5011, G06F 21/44, G06F 21/78, G06F 2221/2141
+CPC: G06F 9/5027, G06F 9/4881, G06N 3/0475
 
-### [DYNAMIC WORKFLOW MANAGEMENT AND HEALTH MONITORING IN CLOUD PLATFORMS](https://patents.google.com/patent/US20260405627A1/en)
-`US20260405627A1` | Application | NVIDIA Corporation | published 2026-12-17 | filed 2025-06-13 | score 0.18
+### [TENSOR UNIT HAVING CONFIGURABLE IN-ORDER / OUT-OF-ORDER INTERRUPT GENERATION AND SERVICING](https://patents.google.com/patent/US20260414169A1/en)
+`US20260414169A1` | Application | Microsoft Technology Licensing, LLC | published 2026-12-24 | filed 2025-06-19 | score 0.18
 
-Apparatuses, systems, and techniques for monitoring and controlling the health of workflows of a cloud platform are disclosed herein. A performance of an operation pertaining to a workflow of a cloud-based platform is monitored to detect a change of a health status of the workflow. Responsive to a detection in the change of the health status, a health status of each additional workflow of the cloud-based platform is...
+Tensor unit having configurable in-order and out-of-order interrupt generation and servicing, and related methods of operation and computer-readable media are also disclosed. The tensor unit is configurable to generate in-order and/or out-of-order interrupts for processing errors encountered as a result of executing input commands. When the tensor unit is configured to generate out-of-order interrupts for processing...
 
-CPC: G06F 9/4881, G06F 11/3006, G06F 11/3452
+CPC: G06F 11/0772, G06F 9/4881
 
-### [Application management platform for hyper-converged cloud infrastructures](https://patents.google.com/patent/US12831532B2/en)
-`US12831532B2` | Grant | NVIDIA Corporation | published 2026-12-15 | filed 2024-01-18 | score 0.18
+### [Security and resiliency for cloud to edge deployments](https://patents.google.com/patent/US12841129B2/en)
+`US12841129B2` | Grant | Intel Products IP LLC | published 2026-12-22 | filed 2023-09-26 | score 0.18
 
-An application management platform comprising at least a packaging and bundling component, a deployment management component, and an update component. The packaging and bundling component versions, packages, and bundles a plurality of infrastructure components for a remote data center. The deployment management component provisions one or more nodes of the remote data center with the plurality of infrastructure...
+Various systems and methods are described for implementing cloud-to-edge (C2E) security are disclosed, including systems and methods for the execution of various workloads that are distributed among multiple edge computing nodes. An example technique for managing distributed workloads includes: identifying characteristics of a distributed workload from an execution of the distributed workload, for a distributed...
 
-CPC: G06F 8/65, G06F 9/5077
+CPC: H04L 63/20, G06F 9/5038, G06F 9/505, G06F 9/5077, G06F 9/5083
 
-### [CONTEXT-AWARE ARTIFICIAL INTELLIGENCE AGENT FOR DYNAMIC OPTIMIZATION OF BACKUP COMPRESSION PROCESSES AND RESOURCE EFFICIENCY](https://patents.google.com/patent/US20260405641A1/en)
-`US20260405641A1` | Application | DELL PRODUCTS L.P. | published 2026-12-17 | filed 2025-06-17 | score 0.18
+### [LOAD BALANCING METHOD AND APPARATUS FOR DISTRIBUTED SYSTEM, ELECTRONIC DEVICE AND MEDIUM](https://patents.google.com/patent/US20260414143A1/en)
+`US20260414143A1` | Application | TENCENT TECHNOLOGY (SHENZHEN) COMPANY LIMITED | published 2026-12-24 | filed 2026-08-26 | score 0.18
 
-An information handling system analyzes data to determine type and structure of the data. The information handling system also selects a data compression algorithm based on the type and the structure of the data. In addition, the information handling system monitors system performance to determine system load and allocates resources to data compression of the data based on data criticality in response to a...
+A load balancing method for a distributed system is applied to a scheduling node in the distributed system. The distributed system includes the scheduling node and a plurality of computing and storage nodes, and an index stored in the distributed system is partitioned into shards. The method includes executing an index change on the plurality of computing and storage nodes; determining a first deviation of a number...
 
-CPC: G06F 9/505, G06F 9/5038, G06F 11/3433, H03M 7/30, G06F 2209/501
+CPC: G06F 9/505
 
-### [MANAGING RESOURCE SHARING IN A MULTI-CORE DATA PROCESSING FABRIC](https://patents.google.com/patent/US20260405639A1/en)
-`US20260405639A1` | Application | ThroughPuter, Inc. | published 2026-12-17 | filed 2026-08-28 | score 0.18
+### [WORKLOAD FORECASTING AND PLANNING IN HYBRID MULTI-CLOUD COMPUTING ENVIRONMENTS](https://patents.google.com/patent/US20260414147A1/en)
+`US20260414147A1` | Application | SAP SE | published 2026-12-24 | filed 2026-09-04 | score 0.17
 
-A configurable logic platform may include a physical interconnect for connecting to a processing system, first and second reconfigurable logic regions, a configuration port for applying configuration data to the first and second reconfigurable logic regions, and a reconfiguration logic function accessible via transactions of the physical interconnect, the reconfiguration logic function providing restricted access to...
+A machine learning model is trained to predict short- and long-term resource usage for a user and to take these predictions and forms a provisioning plan for one or more resources, optimized such that resources are started in enough time before they are needed to be used to reduce or eliminate any appreciable delay on the user experience-side but not too much before they are needed that the resource(s) would be idle...
 
-CPC: G06F 9/5038, G06F 9/4881, G06F 8/656, G06F 9/5027, G06F 15/173
+CPC: G06F 9/5077, G06F 9/5038, G06F 9/5072, G06F 2209/5019, G06F 2209/503
 
-### [Flexible computing resource cluster allocation](https://patents.google.com/patent/US12831591B2/en)
-`US12831591B2` | Grant | Target Brands, Inc. | published 2026-12-15 | filed 2023-01-17 | score 0.17
+### [SIGNAL PROCESSING DEVICE AND VEHICLE DISPLAY APPARATUS INCLUDING THE SAME](https://patents.google.com/patent/US20260414116A1/en)
+`US20260414116A1` | Application | LG ELECTRONICS INC. | published 2026-12-24 | filed 2024-03-13 | score 0.17
 
-The present disclosure relates to a flexible computing resource cluster allocation system and method, wherein a user who needs to complete a task which requires an amount of computing power, may define a cluster of computing resources to complete the task via a local workspace. Clusters may be created in a computing platform (related to the enterprise or provided by a third party) according to the defined...
+An embodiment of the present disclosure provides a signal processing device and a vehicle display apparatus including the same. The signal processing device includes a processor configured to execute a core orchestrator and a vehicle orchestrator, wherein the processor is configured to execute at least one application based on a container runtime, and the vehicle orchestrator is configured to perform monitoring and...
 
-CPC: G06F 9/5038, G06F 9/455, G06F 9/45558, G06F 9/48, G06F 9/4843
+CPC: G06F 9/485, B60W 30/12, B60W 50/02, G06F 8/65, B60W 2400/00
+
+### [DATABASE SYSTEM HAVING DISTRIBUTED INTEROPERABLE MEMORY AND PROCESSING FORM BY PROCESSING CORE RESOURCES](https://patents.google.com/patent/US20260414311A1/en)
+`US20260414311A1` | Application | Ocient Inc. | published 2026-12-24 | filed 2026-09-04 | score 0.17
+
+A database system includes pluralities of processing core resources of computing device clusters. A processing core resource includes locally interoperable memory device and processing module. Distributed interoperable memory and processing formed by pluralities of locally interoperable memory device and processing module of processing core resources. Memory of the distributed interoperable memory and processing...
+
+CPC: G06F 16/24542, G06F 3/0604, G06F 3/0647, G06F 3/068, G06F 7/24
 
 ## AI and machine learning (15)
 
-### [LARGE LANGUAGE MODEL INFERENCE USING ERROR COMPENSATION NEURAL NETWORKS](https://patents.google.com/patent/US20260406093A1/en)
-`US20260406093A1` | Application | VMware LLC | published 2026-12-17 | filed 2025-06-12 | score 0.31
+### [Connection weight learning for guided architecture evolution](https://patents.google.com/patent/US12839782B2/en)
+`US12839782B2` | Grant | Google LLC | published 2026-12-22 | filed 2024-06-18 | score 0.33
 
-A computer is configured to increase the precision of a compressed large language model (LLM), the compressed LLM being a compressed version of an original LLM, by performing the steps of: computing actual training errors based on original training outputs and compressed training outputs, the original training outputs being generated by the original LLM based on training input tokens, and the compressed training...
+Methods, systems, and apparatus, including computer programs encoded on a computer storage medium, for determining one or more neural network architectures of a neural network for performing a video processing neural network task. In one aspect, a method comprises: at each of a plurality of iterations: selecting a parent neural network architecture from a set of neural network architectures; training a neural...
 
-CPC: G06N 3/0495, G06N 3/045, G06N 3/08
+CPC: G06V 10/82, G06N 3/045, G06T 1/20, G06T 3/4046, G06T 7/207
 
-### [GENERATING IMAGE SCENARIOS BASED ON EVENTS](https://patents.google.com/patent/US20260406469A1/en)
-`US20260406469A1` | Application | Snap Inc. | published 2026-12-17 | filed 2026-08-25 | score 0.31
+### [SYSTEM AND METHOD ENABLING APPLICATION OF AUTONOMOUS ECONOMIC AGENTS](https://patents.google.com/patent/US20260414728A1/en)
+`US20260414728A1` | Application | UVUE Ltd | published 2026-12-24 | filed 2026-09-08 | score 0.32
 
-Methods and systems are disclosed for suggesting scenarios for an image using one or more machine learning models based on a detected event. The methods and systems detect, by an interaction system associated with a first user, an event associated with a second user and generate a prompt comprising the event and a request for a plurality of scenarios that are relevant to the event. The methods and systems process...
+Disclosed is a system enabling application of autonomous economic agents (AEAs) across problem domains. The system comprises a decentralised computing network configured to implement a software framework including a domain-independent protocol specification language (DIPSL), a protocol generator (PG), AEAs communicably coupled with micro-agents; and an external computing arrangement comprising external computing...
 
-CPC: G06T 11/00, G06F 3/0484, G06F 3/0488, G06F 16/532, G06F 40/40
+CPC: G06N 5/043, G06N 20/00
 
-### [SYSTEM AND METHOD FOR OPTIMIZING MULTI-DOMAIN MACHINE LEARNING MODELS](https://patents.google.com/patent/US20260406110A1/en)
-`US20260406110A1` | Application | Profformance Technologies Private Limited | published 2026-12-17 | filed 2026-08-04 | score 0.30
+### [TRAINING A MACHINE LEARNING MODEL TO ASSESS EMBRYO CHARACTERISTICS FROM VIDEO IMAGE DATA](https://patents.google.com/patent/US20260415023A1/en)
+`US20260415023A1` | Application | EmGenisys, Inc. | published 2026-12-24 | filed 2026-03-12 | score 0.31
 
-A system, method, and computer-readable medium for runtime library lifecycle management during inference of a quantized machine learning model on a resource-constrained target device. A runtime dependency graph, implemented as a directed acyclic graph with typed and weighted dependency edges, is generated for software libraries identified for the quantized machine learning model. An abstraction layer maintains a...
+To provide an image processing apparatus capable of relatively efficiently performing a plurality of tasks related to an image using a neural network. SOLUTION: An image processing apparatus (1) includes: a first neural network (11) that performs a first process related to extraction of an image feature amount (C) based on first input data related to an image; a second neural network (12) that performs a second...
 
-CPC: G06N 3/092, G06N 3/045, G06N 3/048, G06N 3/0495
+CPC: G06T 7/0012, G06N 3/02, G06T 3/40, G06T 7/20, G16H 30/20
 
-### [Systems and methods for providing privacy protection and utility preservation in multi-attribute data transformation with theoretical proofs](https://patents.google.com/patent/US12832022B2/en)
-`US12832022B2` | Grant | JPMORGAN CHASE BANK, N.A. | published 2026-12-15 | filed 2023-08-14 | score 0.30
+### [Method and apparatus with machine learning model](https://patents.google.com/patent/US12839371B2/en)
+`US12839371B2` | Grant | Samsung Electronics Co., Ltd. | published 2026-12-22 | filed 2023-06-27 | score 0.30
 
-In some aspects, the techniques described herein relate to a method including: executing a machine learning model; providing a data transformation module of the machine learning model that outputs a transformed dataset; providing a sensitive attribute suppression module of the machine learning model that outputs a sensitive attribute suppression loss; providing an annotated useful attribute preservation module of...
-
-CPC: G06N 3/045, G06F 18/214, G06F 21/6245, G06N 3/09
-
-### [LARGE LANGUAGE MODEL (LLM) GUIDED ROBUST LEARNING SYSTEM DESIGN FOR C2 DETECTION](https://patents.google.com/patent/US20260407959A1/en)
-`US20260407959A1` | Application | Palo Alto Networks, Inc. | published 2026-12-17 | filed 2026-08-26 | score 0.29
-
-Various embodiments provide a system, method, and device for applying a C2 machine learning-based detection framework. The method incudes (i) generating a fuzzing based on a C2 machine-learning detection model using a large learning model for performing profile-based seed generation; and (ii) detecting C2 traffic using the C2 machine learning detection model.
-
-CPC: H04L 63/1425, H04L 41/16, H04L 63/1466, H04L 63/20, G06N 3/08
-
-### [SYSTEM AND METHOD OF PERFORMING ROOT CAUSE ANALYSIS (RCA) IN A RECALL MANAGEMENT ENVIRONMENT](https://patents.google.com/patent/US20260406078A1/en)
-`US20260406078A1` | Application | Honeywell International Inc. | published 2026-12-17 | filed 2025-06-16 | score 0.29
-
-The present disclosure provides a method and system for performing root cause analysis (RCA) in a recall management environment. The method includes detecting anomalous product batches by analyzing manufacturing and quality data using anomaly detection techniques. Structured and unstructured data relevant to the anomalies is then queried and collected from multiple data sources. The collected data is preprocessed...
-
-CPC: G06N 3/042
-
-### [GRAPH-BASED MULTIVARIATE TIME-SERIES FORECASTING FOR MULTI-SEASONALITY WITH META-LEARNING](https://patents.google.com/patent/US20260406119A1/en)
-`US20260406119A1` | Application | NEC Laboratories Europe GmbH | published 2026-12-17 | filed 2023-06-15 | score 0.29
-
-A method for graph-based multivariate time-series forecasting with meta-learning that forecasts time-series with different properties includes meta-learning to select one or more forecasting models to use for one or more individual time-series based on a graph structure associated with the one or more individual time-series. The method further includes training a graph-neural network to determine node embeddings...
-
-CPC: G06N 3/0985, G06N 3/042
-
-### [HETEROGENOUS ENTITY MODELING VIA GRAPH NEURAL NETWORKS](https://patents.google.com/patent/US20260406087A1/en)
-`US20260406087A1` | Application | Microsoft Technology Licensing, LLC | published 2026-12-17 | filed 2025-06-17 | score 0.29
-
-Aspects of the disclosure include a machine learning architecture for leveraging heterogenous entity modeling via graph neural networks to predict notification engagement. A method includes constructing a heterogeneous graph having a plurality of nodes and edges. The nodes represent distinct entities, including member nodes, notification nodes, and contextual nodes, and the edges represent relationships or...
-
-CPC: G06N 3/0455
-
-### [PREDICTING T-CELL RECEPTOR TO ANTIGEN BINDING USING MACHINE LEARNING MODELS](https://patents.google.com/patent/US20260406827A1/en)
-`US20260406827A1` | Application | Isomorphic Labs Limited | published 2026-12-17 | filed 2026-06-09 | score 0.28
-
-Methods, systems, and apparatus, including computer programs encoded on a computer storage medium, for determining whether a T-cell receptor (TCR) will recognize an antigen. In one aspect, a system comprises obtaining a network input that characterizes a TCR and an antigen, processing the network input characterizing the TCR and the antigen using an embedding neural network to generate a TCR-antigen embedding...
-
-CPC: G16B 40/00, G06F 30/27, G06N 3/0475, G16B 15/30
-
-### [ENHANCED BEHAVIOR ANALYTICS SYSTEM WITH NEURAL NETWORK-BASED ANOMALY ESTIMATION, LLM RISK SUMMARIZATION, AND INACTIVE USER MODELING](https://patents.google.com/patent/US20260407952A1/en)
-`US20260407952A1` | Application | Palo Alto Networks, Inc. | published 2026-12-17 | filed 2025-06-17 | score 0.28
-
-A multi-perspective UEBA/UBA system has been created to use machine learning models to predict/estimate parameters of different probability distributions of different behavior perspectives. The multi-perspective UBA/UEBA system has also been enhanced to incorporate inactivity as a behavior perspective to inform detection of risky behavior. When behavior analytics detects risky behavior, an artificial intelligence...
-
-CPC: H04L 63/1425, G06N 3/082
-
-### [Predicting and avoiding failures in computer simulations using machine learning](https://patents.google.com/patent/US12831940B2/en)
-`US12831940B2` | Grant | Saudi Arabian Oil Company | published 2026-12-15 | filed 2021-04-01 | score 0.28
-
-In an example method, a system obtains first data indicating a plurality of properties of a first reservoir. The system determines, using a computerized neural network, a first metric representing a likelihood that a first computer simulation of the first reservoir can be performed to completion using a computer model and the first data. Further, the system determines that the first metric is less than a threshold...
-
-CPC: G06F 30/27, G01V 20/00, G06N 3/08
-
-### [AI-POWERED DYNAMIC MODEL SELECTION WITH JUSTIFICATION](https://patents.google.com/patent/US20260406100A1/en)
-`US20260406100A1` | Application | GOOGLE LLC | published 2026-12-17 | filed 2026-04-02 | score 0.28
-
-Implementations relate to a computer-implemented process that can include identifying a user query, generating one or more indications of candidate large language models (LLMs) from a plurality of LLMs using a classifier based on the query and characteristics of each LLM, and identifying one or more natural language justifications that relate a candidate LLM to the query. An indication of the LLMs and justifications...
+An apparatus includes: one or more processors configured to: randomly split a training data set into a first training data set comprising a first label assigned to first data and a second training data set comprising a second label assigned to second data; train a first neural network using a semi-supervised learning scheme based on the first training data set comprising the first label, and an unlabeled second...
 
 CPC: G06N 3/0895
 
-### [System and method for improving machine learning classifiers using synthetic inputs and gradient direction analysis](https://patents.google.com/patent/US12832053B2/en)
-`US12832053B2` | Grant | D5AI LLC | published 2026-12-15 | filed 2025-08-28 | score 0.28
+### [Instance-adaptive image and video compression using machine learning systems](https://patents.google.com/patent/US12841249B2/en)
+`US12841249B2` | Grant | QUALCOMM INCORPORATED | published 2026-12-22 | filed 2024-01-23 | score 0.30
 
-Computer-implemented systems and methods improve training of a neural network. Whether a target node is not decisive on a training data item is determined. Upon a determination that the target node is not decisive, a partial derivative of an objective for the target node is multiplied by a factor greater than 1.0 for the training data item. Determining whether the target node is not decisive can comprise determining...
+Techniques are described for compressing data using machine learning systems and tuning machine learning systems for compressing the data. An example process can include receiving, by a neural network compression system (e.g., trained on a training dataset), input data for compression by the neural network compression system. The process can include determining a set of updates for the neural network compression...
 
-CPC: G06N 3/088, G06F 18/24, G06N 3/04, G06N 3/044, G06N 3/045
+CPC: H04N 19/184, G06N 3/045, G06N 3/088
 
-### [BUILDING DEEP LEARNING MODELS USING GRAPH REPRESENTATIONS OF LINKS](https://patents.google.com/patent/US20260406001A1/en)
-`US20260406001A1` | Application | International Business Machines Corporation | published 2026-12-17 | filed 2025-06-11 | score 0.28
+### [TOKEN POSITION PARALLELISM FOR TRANSFORMER-BASED NEURAL NETWORKS](https://patents.google.com/patent/US20260414668A1/en)
+`US20260414668A1` | Application | NVIDIA Corporation | published 2026-12-24 | filed 2025-06-20 | score 0.30
 
-A system and method for curating and representing microbiome data that is suitable for AI/ML and foundation models. A workflow process is implemented to curate nodes and edges of graphic data from a sample metagenomic data to link microbial taxa e.g., species, to their specific functions by deriving a specific graph structure for every metagenomic sample. The method derives a population of graphs, i.e., one graph...
+Apparatuses, systems, and techniques to generate inferences for input data in parallel. In at least one embodiment, inferences based on input data may be generated using one or more neural networks that include a transformer. Different tokens of a sequence of tokens are distributed to different processors according to respective sums of token positions in the sequence for different iterations of attention...
 
-CPC: G06F 30/27, G06N 3/08
+CPC: G06N 3/0455
 
-### [Electronic document processing using optimized encoder-based machine learning models](https://patents.google.com/patent/US12832046B1/en)
-`US12832046B1` | Grant | SirionLabs Pte Ltd | published 2026-12-15 | filed 2026-04-13 | score 0.28
+### [SYSTEM](https://patents.google.com/patent/US20260415435A1/en)
+`US20260415435A1` | Application | SoftBank Group Corp. | published 2026-12-24 | filed 2026-06-19 | score 0.30
 
-Methods, systems, and apparatus, including computer programs encoded on computer storage media for high-fidelity multi-factor content retrieval. A transformer model is trained on a data set of question/positive paragraph pairs and a data set of question/negative paragraph pairs. A classification and definition extraction model is trained based on clause categories. An indexed vector database comprising a plurality...
+A system includes circuitry configured to receive an audio signal stream from a remote terminal and convert the audio signal stream into text data using a speech recognition model comprising a transformer encoder with multi-head self-attention and feed-forward layers. The circuitry generates a toxicity score and an emotion score vector for the text data using a neural classifier based on transformer-generated...
 
-CPC: G06N 3/08, G06N 3/045
+CPC: G10L 15/16, G06N 3/0455, G06N 3/0499, G10L 13/10, G10L 15/02
+
+### [Using language models to improve the explainability of machine learning systems](https://patents.google.com/patent/US12839372B2/en)
+`US12839372B2` | Grant | Zeta Global Corp. | published 2026-12-22 | filed 2024-05-28 | score 0.30
+
+The subject technology uses a bootstrapping approach to train language models (LMs) to explain outcomes determined by neural networks, ensemble models, reinforcement learning models, LMs, and other black box machine learning models. The bootstrapping approach may train multiple iterations of a tuned LM using training data determined from progressively complex machine learning models and progressively detailed...
+
+CPC: G06N 3/0895
+
+### [METHODS AND SYSTEMS FOR CONTROL, COMMUNICATION, DETECTION, AND NAVIGATION OF AUTONOMOUS AIRFIELD DRIVING VEHICLES](https://patents.google.com/patent/US20260414694A1/en)
+`US20260414694A1` | Application | Airwai, Inc. | published 2026-12-24 | filed 2026-06-18 | score 0.30
+
+A system, method, and non-transitory computer-readable medium for autonomous operation of a vehicle in which a machine-learning model is continuously improved by a closed-loop process that locally adapts the model onboard the vehicle and globally retrains it across a fleet at a remote model-update cloud, such that detection performance compounds over operating time. The machine-learning model comprises an ensemble...
+
+CPC: G06N 3/088
+
+### [EMBEDDED PREDICTIVE MACHINE LEARNING MODELS](https://patents.google.com/patent/US20260414437A1/en)
+`US20260414437A1` | Application | H2O.ai Inc. | published 2026-12-24 | filed 2025-06-24 | score 0.30
+
+Data associated with one or more data sources is transformed into a format associated with a common ontology using one or more transformers. One or more machine learning models are generated based at least in part on the transformed data. The one or more machine learning models and the one or more transformers are provided to a remote device.
+
+CPC: G06F 18/213, G06F 16/86, G06F 16/907, G06N 5/022, G06N 20/00
+
+### [EFFICIENT INFERENCE USING ADAPTED TRANSFORMER WITH TOKEN ABSTRACTOR](https://patents.google.com/patent/US20260414665A1/en)
+`US20260414665A1` | Application | Intel Corporation | published 2026-12-24 | filed 2023-12-06 | score 0.29
+
+A computing system comprising a processor, and a memory coupled to the processor, the memory storing a neural network, the neural network comprising a plurality of transformer layers, and one or more adapted transformer layers arranged among the plurality of transformer layers, where each adapted transformer layer includes a token abstractor coupled between a first attention network and a feed forward network, the...
+
+CPC: G06N 3/045, G06N 3/0985
+
+### [CONTEXTUAL IMAGE TRANSLATION USING NEURAL NETWORKS](https://patents.google.com/patent/US20260414695A1/en)
+`US20260414695A1` | Application | NVIDIA Corporation | published 2026-12-24 | filed 2026-08-28 | score 0.29
+
+Apparatuses, systems, and techniques to facilitate generation of one medical image from another medical image using one or more neural networks trained using a generative adversarial network (GAN) that utilizes a bidirectional encoder representations from transformers (BERT) as a discriminator. In at least one embodiment, one or more neural networks trained using a GAN comprising a BERT discriminator generate a...
+
+CPC: G06N 3/088, G06F 18/214, G06N 3/08, G06T 7/0012, G06V 10/764
+
+### [Tuning large language models for next sentence prediction](https://patents.google.com/patent/US12839366B2/en)
+`US12839366B2` | Grant | QUALCOMM Incorporated | published 2026-12-22 | filed 2023-11-28 | score 0.29
+
+A processor-implemented method includes generating a group of single-head attention (SHA) operations based on a number of attention heads in a multi-head attention (MHA) mechanism, each SHA operation corresponding to a respective attention head of a group of attention heads associated with the MHA mechanism. The method also includes parallelly executing each of one of the group of SHA operations independently...
+
+CPC: G06N 3/08
+
+### [METHODS AND SYSTEMS FOR DETERMINING A DOCUMENT STOPPING POINT](https://patents.google.com/patent/US20260414698A1/en)
+`US20260414698A1` | Application | RELATIVITY ODA LLC | published 2026-12-24 | filed 2026-09-08 | score 0.29
+
+A computer-implemented method, computing system, and non-transitory computer-readable medium are disclosed for configuring a machine learning-assisted review process. The method includes receiving user-defined parameters, retrieving a set of documents based on these parameters, and displaying the documents for user review and coding. Coding decisions are associated with the documents and used to modify training...
+
+CPC: G06N 3/091, G06Q 50/18
+
+### [SYNTHESIZABLE MOLECULE GENERATION VIA ITERATIVE REFINEMENT](https://patents.google.com/patent/US20260415549A1/en)
+`US20260415549A1` | Application | NVIDIA Corporation | published 2026-12-24 | filed 2026-02-05 | score 0.29
+
+Systems and methods for synthesizable molecule generation employ neural networks to iteratively refine synthesis pathways for producing synthesizable end-product molecules corresponding to one or more target molecules. According to one or more embodiments, a bidirectional autoregressive transformer generates synthesis pathways and refines generated synthesis pathways in both bottom-up and top-down directions, while...
+
+CPC: G16C 20/10, G06N 3/12, G16C 20/70
+
+## Privacy, surveillance and manipulation (15)
+
+### [SYSTEM AND METHOD FOR RECORDING, TOKENIZING, AND VALIDATING SPIRITUAL DEVOTIONS VIA DISTRIBUTED LEDGER TECHNOLOGY](https://patents.google.com/patent/US20260414530A1/en)
+`US20260414530A1` | Application | Jimmy Wagner, James Wagner | published 2026-12-24 | filed 2026-05-14 | score 0.25
+
+A system and method for recording, tokenizing, and validating spiritual devotions using distributed ledger technology are disclosed. The system includes a wearable device configured to detect and log devotional acts, which are converted into Devotional Proof Records (DPRs) and stored immutably on a blockchain. Verified acts generate symbolic, non-financial tokens (DevotionCoin™) representing spiritual value without...
+
+CPC: G06F 21/6245, G16H 40/67, H04L 9/50
+
+### [Wearable device operable to detect and/or manage user emotion](https://patents.google.com/patent/US12835252B2/en)
+`US12835252B2` | Grant | HAPPY HEALTH, INC. | published 2026-12-22 | filed 2020-06-17 | score 0.25
+
+A method of monitoring an emotional state of a user including obtaining data corresponding to one or more physiological parameters of a user using one or more physiological parameters; detecting via the physiological sensors a change in at least one of the one or more physiological parameters; requesting, via a user device, an emotional state identifier corresponding to the change; and providing, via the user...
+
+CPC: A61B 5/165, A61B 5/02055, A61B 5/02427, A61B 5/0533, A61B 5/0816
+
+### [INFORMATION PROCESSING APPARATUS](https://patents.google.com/patent/US20260409565A1/en)
+`US20260409565A1` | Application | KEIO UNIVERSITY, i2medical consolidated company | published 2026-12-24 | filed 2024-07-24 | score 0.24
+
+An information processing apparatus according to an embodiment includes a determination unit that generates a determination result wherein a mental state of a target person is determined by inputting, to a learned model, pulsation information regarding a heart rate of the target person and body motion information regarding a body motion of the target person. The learned model is a learned model that has been learned...
+
+CPC: A61B 5/165, A61B 5/0205, A61B 5/11, A61B 5/318, A61B 5/024
+
+### [Method for performing a Sidelink positioning or ranging procedure in a communication system and a network system](https://patents.google.com/patent/US12841674B2/en)
+`US12841674B2` | Grant | BEIJING XIAOMI MOBILE SOFTWARE CO., LTD. | published 2026-12-22 | filed 2022-05-16 | score 0.24
+
+A method for performing at least one of ranging or SL positioning in a communication system, where the communication system includes a network system, an application server (AS), a first User Equipment (UE1) and a second User Equipment (UE2), and where the network system includes a network exposure function (NEF), a unified data management function (UDM) and an access and mobility management function (AMF), the...
+
+CPC: H04W 64/00, H04W 12/02, H04W 12/63, H04W 60/04, H04W 92/18
+
+### [Personal contact information management system](https://patents.google.com/patent/US12839244B1/en)
+`US12839244B1` | Grant | Jacquelyn DeHart, Christopher DeHart | published 2026-12-22 | filed 2024-09-26 | score 0.22
+
+A computer system stores and updates personal contact information that a user organizes into various templates the user decides are appropriate for different interpersonal situations. The system provides a unique machine-readable link representing a particular template to a requestor, and allows the user to selectively approve providing the requestor's machine with an encryption token granting read-only access to...
+
+CPC: G06F 21/6245, G06F 21/6227, G06F 21/6272, H04L 63/10, H04L 63/12
+
+### [System and Process for Selective Location-Based Anonymity and Privacy](https://patents.google.com/patent/US20260414540A1/en)
+`US20260414540A1` | Application | Balcony Labs Inc. | published 2026-12-24 | filed 2026-08-11 | score 0.22
+
+Implementations of enhancing privacy and anonymity for users of a computer system are provided. For example, selective anonymity for one or more users may be provided in which the one or more users may be anonymous or not, with various degrees of anonymity in between. A “vault” or other information repository may be used to save information (e.g., all information retained, all or a portion of privacy-related or...
+
+CPC: G06F 21/6254, H04W 12/02
+
+### [APPARATUSES AND METHODS FOR FACILITATING PRIVACY IN RESPECT OF ARTIFICIAL INTELLIGENCE AGENTS USING A DETERMINISTIC POLICY BRIDGE](https://patents.google.com/patent/US20260414526A1/en)
+`US20260414526A1` | Application | AT&T Communications Services India Private Limited, AT&T Intellectual Property I, L.P. | published 2026-12-24 | filed 2025-06-23 | score 0.22
+
+Aspects of the subject disclosure may include, for example, interacting with a first user via a first agent, resulting in a first interaction, determining, based on the first interaction, a first context associated with a first request for access to first data associated with a second user, determining, via a second agent and based on deterministic rules and policies, that the first context allows for access to the...
+
+CPC: G06F 21/6245, H04W 12/08
+
+### [Collaborative ranging method and apparatus, communication device and storage medium](https://patents.google.com/patent/US12841678B2/en)
+`US12841678B2` | Grant | Beijing Xiaomi Mobile Software Co., Ltd. | published 2026-12-22 | filed 2021-11-22 | score 0.22
+
+The present application discloses an information transmission method and apparatus, a communication device and a storage medium. The method comprises: a ranging server receives a collaborative ranging request message from a ranging request terminal, the collaborative ranging request message requesting collaborative ranging with respect to a target user equipment (UE); and determining whether to perform collaborative...
+
+CPC: H04W 64/006, H04W 8/16, H04W 12/02
+
+### [Scheduling of data privacy integration protocol processing based on application availability](https://patents.google.com/patent/US12839223B2/en)
+`US12839223B2` | Grant | SAP SE | published 2026-12-22 | filed 2025-01-13 | score 0.21
+
+The present disclosure involves systems, software, and computer implemented methods for data privacy. One example method includes logging data privacy integration protocol activity information. A data privacy integration protocol request having a context is received. Logged data privacy integration protocol activity information is determined based on the context, along with first work package timing information for...
+
+CPC: G06F 21/604, G06F 11/3055, G06F 21/6245, G06F 2221/2151
+
+### [SYSTEM FOR DETERMINATION AND CHANGE OF PHYSIOLOGICAL RESPONSE AND EMOTIONAL STATE](https://patents.google.com/patent/US20260409547A1/en)
+`US20260409547A1` | Application | Anya L. Getman | published 2026-12-24 | filed 2026-06-15 | score 0.21
+
+The techniques described herein relate to a system including: a housing including a gripping area and an exterior wall portion; a receptacle coupled to the housing, or at least partially defined by the housing; a sensor array, including a camera and an accelerometer, wherein the camera is located in an interior of the housing facing toward the exterior wall portion; and a communication nexus in communication with...
+
+CPC: A61B 5/1101, A61B 5/0022, A61B 5/0077, A61B 5/01, A61B 5/0255
+
+### [System and method for verified reporting of illness states using disparate datasets](https://patents.google.com/patent/US12840142B2/en)
+`US12840142B2` | Grant | Kenvue Brands LLC | published 2026-12-22 | filed 2021-09-28 | score 0.21
+
+Illness states are reported to create disparate data sets associated with illness reports. The illness reports are verified by comparing and correlating information in the data sets. Illness reports are indicated by location-specific markers displayed on a map of a particular geographical region of interest by a computing device having a display screen. Illness reports having associated data in both data sets are...
+
+CPC: G16H 50/80, G06F 16/29, G06Q 30/0269, G16H 50/70, G16Z 99/00
+
+### [GENERATING PRIVACY-AWARE INCIDENT CLASSIFICATIONS WITH REMEDIATION UTILIZING ARTIFICIAL INTELLIGENCE AGENTS](https://patents.google.com/patent/US20260414479A1/en)
+`US20260414479A1` | Application | OneTrust Inc. | published 2026-12-24 | filed 2025-06-23 | score 0.21
+
+Methods, systems, and non-transitory computer readable storage media are disclosed for managing privacy incidents and compliance risks utilizing monitoring artificial intelligence agents to generate contextual information regarding anomalous interactions within a computing environment. In particular, the disclosed systems interface with one or more monitoring artificial intelligence agents operating on storage...
+
+CPC: G06F 21/554, G06F 11/3438, G06F 21/552, G06F 21/6245, G06N 20/00
+
+### [System and method for preserving privacy for a set of data packets](https://patents.google.com/patent/US12839240B2/en)
+`US12839240B2` | Grant | JIO PLATFORMS LIMITED | published 2026-12-22 | filed 2022-12-23 | score 0.21
+
+The present invention provides a robust and effective solution to an entity or an organization by enabling the entity to implement a system for that links together a wide variety of media processing systems to complete complex workflows. The system can be configured to read files in one format, process the files, and export the files in another. The system can be a cross-platform and can be easily ported to various...
+
+CPC: G06F 21/6245, H04N 21/23418, H04N 21/234345, H04N 21/45455
+
+### [SYSTEM AND METHOD FOR PERFORMING DISTRIBUTED SEGMENTATION OF ENTITIES FOR TARGETED COMMUNICATION](https://patents.google.com/patent/US20260414900A1/en)
+`US20260414900A1` | Application | Webklipper Technologies Private Limited | published 2026-12-24 | filed 2026-08-06 | score 0.21
+
+A system for distributed segmentation of entities for targeted communication. The system includes a campaign management platform configured to receive a segmentation definition and partition it into a platform-executed portion and a customer-executed portion based on referenced entity types. The platform executes its portion to generate a first set of entity identifiers. A customer-side processing component,...
+
+CPC: G06Q 30/0269, G06Q 30/0204, G06Q 30/0255
+
+### [Local differential privacy using static random-access memory](https://patents.google.com/patent/US12839243B2/en)
+`US12839243B2` | Grant | UNIVERSITY OF SOUTH ALABAMA, NORTH CAROLINA STATE UNIVERSITY | published 2026-12-22 | filed 2024-08-30 | score 0.21
+
+Techniques for data manipulation based on local differential privacy using static random-access memory are disclosed. Data that requires differential privacy data manipulation is accessed for storage. The data is prepared for storage using key-based shuffling. Keys are selected by a random key index generator. The shuffled data is stored in a static random-access memory (SRAM). The SRAM comprises high-reliability...
+
+CPC: G06F 21/6245
